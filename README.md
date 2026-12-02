@@ -1,16 +1,35 @@
+# 🧪 SQL Normalization, DDL & Aggregation
+ 
+> 🎓 Lab from the **Ironhack Java AI Backend Development Bootcamp** (2026). Below you'll find what I built, followed by the original lab instructions.
+ 
+## ✅ What I built
+ 
+- **Exercise 1 – Blog database** (`Ex1.sql`): normalised a flat dataset to 3NF with `author`, `books` and an `author_books` join table
+- **Exercises 2 & 3 – Airline database** (`Ex2&3.sql`): normalised into `customers`, `flights`, `aircrafts` and `bookings`, with primary and foreign keys
+- **Aggregation queries**: counts, averages and maximums with `GROUP BY`, filters with `LIKE` and `BETWEEN`, and `JOIN`s across tables (e.g. average mileage per customer status, bookings per aircraft)
+## 📚 Concepts practised
+ 
+Normalisation (1NF–3NF), DDL (`CREATE TABLE`, keys, constraints), aggregate functions, `GROUP BY`, `JOIN`s
+ 
+## 🛠️ Tech
+ 
+SQL, MySQL
+ 
+---
+ 
+## 📋 Original lab instructions
+ 
 ![logo_ironhack_blue 7](https://user-images.githubusercontent.com/23629340/40541063-a07a0a8a-601a-11e8-91b5-2f13e4e6b441.png)
-
+ 
 # LAB | SQL Normalization, DDL & Aggregation
-
+ 
 ### Instructions
-
+ 
 1. Fork this repo.
 2. Clone your fork to your local machine.
 3. Solve the challenges.
-
-
 ## Deliverables
-
+ 
 - Upon completion, add your solution to git.
 - Then commit to git and push to your repo on GitHub.
 - Make a pull request and paste the pull request link in the submission field in the Student Portal.
